@@ -1,0 +1,17 @@
+{
+  "name": "Fainance",
+  "short_name": "Fainance",
+  "start_url": "/",
+  "display": "standalone",
+  "scope": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "description": "Offline-friendly money overview with shared expenses and subscriptions.",
+  "icons": [
+    {
+      "src": "/next.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
